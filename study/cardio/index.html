@@ -5,14 +5,115 @@
 <title>外科速查 · Aguu</title><link rel="manifest" href="../../manifest.webmanifest"><link rel="apple-touch-icon" href="../../touch.png"><link rel="icon" href="../../icon192.png">
 <style>
 *{box-sizing:border-box}body{margin:0;background:#f6f7ef;color:#143b35;font:16px/1.7 -apple-system,"PingFang SC",sans-serif}main{width:min(466px,92%);margin:clamp(18px,9vh,93px) auto;padding:clamp(20px,6vw,35px);border-radius:21px;border:1px solid #d3e0d7;background:#fffefa}header{display:flex;align-items:center;gap:10px;font-size:18px;font-weight:700}header em{font:italic bold 18px Georgia;color:#257462;border-left:1px solid #ccd8ce;padding-left:11px}
-h1{font:900 31px/1.4 "Songti SC",serif;margin:26px 0 4px}p{margin:6px 0 16px;color:#48645c}label{display:block;font-weight:600;margin:15px 0 5px}button,input{font:inherit;display:block;width:100%;padding:11px 13px;border:1px solid #a8beb3;background:#fbfcf6;border-radius:10px;color:#143b35}button{margin-top:12px;background:#10594e;border:0;color:#fff;cursor:pointer;font-weight:600}small{display:block;margin-top:14px;color:#55776a}footer{font:13px/1.4 -apple-system,sans-serif;color:#628377;margin:20px 0 0;padding-top:17px;border-top:1px solid #dfe5dc}#message{color:#9e4c28;font-size:15px}#opening{margin-top:1em}img{border-radius:8px}
+h1{font:900 29px/1.4 "Songti SC",serif;margin:24px 0 4px}p{margin:6px 0 14px;color:#48645c}label{display:block;font-weight:600;margin:15px 0 5px}button,input{font:inherit;display:block;width:100%;padding:11px 13px;border:1px solid #a8beb3;background:#fbfcf6;border-radius:10px;color:#143b35}button{margin-top:12px;background:#10594e;border:0;color:#fff;cursor:pointer;font-weight:600}small{display:block;margin-top:14px;color:#55776a}footer{font:13px/1.4 -apple-system,sans-serif;color:#628377;margin:20px 0 0;padding-top:17px;border-top:1px solid #dfe5dc}#message{color:#9e4c28;font-size:15px}img{border-radius:8px}progress{width:100%;height:9px;accent-color:#146a57}#transfer{font-variant-numeric:tabular-nums;min-height:28px;font-size:14px;margin:6px 0}a{color:#146452;display:inline-block;padding-top:14px;font-size:15px}[hidden]{display:none!important}
 </style></head>
 <body><main><header><img width="37" height="37" src="../../touch.png" alt="">外科速查 <em>Aguu</em></header>
-<div id="opening" role="status">正在打开完整图文…</div>
+<section id="opening"><h1 id="phase">正在准备课程</h1><progress id="meter" aria-label="加载进度"></progress><p id="transfer" role="status">正在读取本机入口…</p><button id="again" hidden>重新加载</button><a id="tohome" href="../../index.html">返回首页</a></section>
 <section id="access" hidden><h1>打开班内学习资料</h1>
 <p>请直接点开 Aguu 分享的完整链接，或在下方粘贴。首次打开后，这台设备会记住入口。</p><form id="form"><label for="entry">班内链接</label>
 <input id="entry" type="text" autocomplete="off" spellcheck="false" autocapitalize="off" placeholder="粘贴完整的班内链接"><button id="open" type="submit">打开外科速查</button></form><div id="message" role="status"></div>
 <small>无需账号。不必输入邮箱密码。请在个人设备使用，勿将班内链接公开转发。</small></section>
 <noscript>请在允许 JavaScript 的浏览器中打开。</noscript>
 <footer>powered by astra 6.3 and gemini carbon</footer></main>
-<script src="../../start.js" data-page="study/cardio/index.html" data-pack="vault/cardio.bin" defer></script></body></html>
+<script data-root="../../" data-page="study/cardio/index.html" data-pack="vault/cardio-51b7a2fe1ae343f535cbaa061c66.bin" data-size="51898">(()=>{
+'use strict';
+const cfg=document.currentScript.dataset,root=new URL(cfg.root,location.href);
+const $=id=>document.getElementById(id), enc=new TextEncoder(),dec=new TextDecoder(), tokenName='aguu.full.link.v1';
+const home=cfg.page==='index.html',library=cfg.page==='study/index.html';
+$('tohome').hidden=home;
+const token=s=>s.trim().match(/(?:^|#)read=([A-Za-z0-9_-]{43})(?:$|&)/)?.[1]||s.trim().match(/^[A-Za-z0-9_-]{43}$/)?.[0];
+const saved=()=>{try{return localStorage.getItem(tokenName)}catch{return ''}};
+const original=location.hash,entry=token(original)||saved(),fallback=new URL('inflate.js',root);
+if(original.startsWith('#read='))history.replaceState(null,'',location.pathname);
+function access(text=''){
+ $('opening').hidden=true;$('access').hidden=false;$('message').textContent=text;$('open').disabled=false
+}
+if(!window.crypto?.subtle)return access('请从系统浏览器打开 HTTPS 班内链接。');
+let key,run=0,controller,poly;
+const hex=a=>Array.from(new Uint8Array(a),v=>v.toString(16).padStart(2,'0')).join('');
+const kb=n=>Math.ceil(n/1024)+' KB';
+async function unpack(raw){
+ if(window.DecompressionStream){
+  try{return await new Response(new Blob([raw]).stream().pipeThrough(new DecompressionStream('gzip'))).text()}catch{}
+ }
+ if(!window.pako){
+  if(!poly)poly=new Promise((yes,no)=>{
+   const s=document.createElement('script');s.src=fallback.href;
+   const t=setTimeout(()=>no(Error('inflate')),12000);
+   s.onload=()=>{clearTimeout(t);yes()};s.onerror=()=>{clearTimeout(t);no(Error('inflate'))};document.head.append(s)
+  }).catch(e=>{poly=null;throw e});
+  await poly
+ }
+ return dec.decode(window.pako.ungzip(raw))
+}
+async function transfer(path,mode,notify,cancel){
+ const c=new AbortController();
+ const abort=()=>c.abort();cancel?.addEventListener('abort',abort,{once:true});
+ let idle,hard;
+ const reset=()=>{clearTimeout(idle);idle=setTimeout(abort,12000)};
+ reset();hard=setTimeout(abort,path.startsWith('vault/fig/')?90000:46000);
+ try{
+  const r=await fetch(new URL(path,root),{cache:mode,signal:c.signal,referrerPolicy:'no-referrer',credentials:'omit',mode:'same-origin',redirect:'error'});
+  if(!r.ok)throw Error(r.status===404?'stale':'network');
+  let bin;
+  if(r.body?.getReader){
+   const reader=r.body.getReader(),parts=[];let total=0;
+   for(;;){const {done,value}=await reader.read();if(done)break;parts.push(value);total+=value.length;reset();notify?.(total)}
+   bin=new Uint8Array(total);let offset=0;for(const chunk of parts){bin.set(chunk,offset);offset+=chunk.length}
+  }else bin=new Uint8Array(await r.arrayBuffer());
+  if(bin.length<29)throw Error('short');
+  return await crypto.subtle.decrypt({name:'AES-GCM',iv:bin.subarray(0,12),additionalData:enc.encode('aguu.fast.2|'+path)},key,bin.subarray(12))
+ }finally{clearTimeout(hard);clearTimeout(idle);cancel?.removeEventListener('abort',abort)}
+}
+async function packet(path,progress,signal,force=false){
+ if(!/^vault\/(?:fig\/)?[\w.-]+\.bin$/.test(path))throw Error('path');
+ for(let i=0;i<2;i++){
+  if(signal?.aborted)throw Error('cancel');
+  if(i){progress?.(0,true);await new Promise(y=>setTimeout(y,500));if(signal?.aborted)throw Error('cancel')}
+  try{return await transfer(path,force||i?'reload':'force-cache',progress,signal)}
+  catch(e){if(i||signal?.aborted||navigator.onLine===false)throw e}
+ }
+}
+async function open(t,force=false){
+ if(!t||t.length!==43)return access('请从班内分享的完整链接打开。');
+ const id=++run;controller?.abort();controller=new AbortController();
+ const meter=$('meter'),phase=$('phase'),transferText=$('transfer'),again=$('again');
+ $('open').disabled=true;$('access').hidden=true;$('opening').hidden=false;again.hidden=true;meter.hidden=false;
+ meter.max=+cfg.size;meter.value=0;
+ const label=home?'首页':library?'知识目录':'课程正文';
+ phase.textContent='正在打开'+label;
+ transferText.textContent='正在连接 · '+kb(+cfg.size);
+ const slow=setTimeout(()=>{if(id===run){again.hidden=false;if(!meter.value)transferText.textContent='正在等待网络响应，可重新加载。'}},5400);
+ again.onclick=()=>open(t,true);
+ try{
+  const raw=Uint8Array.from(atob(t.replaceAll('-','+').replaceAll('_','/')+'='),c=>c.charCodeAt(0));
+  if(hex(await crypto.subtle.digest('SHA-256',raw))!=='b1840aeb3df299f79b73dc71d26f73068cf70987e75eae25d0170aecd3c23d9f')return access('链接无效，请向 Aguu 获取完整的班内链接。');
+  key=await crypto.subtle.importKey('raw',raw,'AES-GCM',false,['decrypt']);
+  try{localStorage.setItem(tokenName,t);if(localStorage.getItem(tokenName)!==t)throw Error()}catch{return access('请允许本网站保存本机数据后重试。')}
+  const bin=await packet(cfg.pack,(n,retry)=>{
+   if(run!==id)return;
+   meter.value=n;
+   transferText.textContent=retry?'响应较慢，正在自动重试…':kb(n)+' / '+kb(+cfg.size)+'  ·  '+Math.min(100,Math.floor(100*n/cfg.size))+'%'
+  },controller.signal,force);
+  if(id!==run)return;
+  transferText.textContent='正在整理'+label+'…';meter.value=meter.max;
+  const markup=await unpack(bin);
+  if(id!==run)return;
+  if(!markup.startsWith('<!doctype html>'))throw Error('format');
+  clearTimeout(slow);
+  document.open();
+  window.aguuAsset=async(path,asJSON=false)=>{const bytes=await packet(path);return asJSON?JSON.parse(await unpack(bytes)):bytes};
+  document.write(markup);document.close()
+ }catch(e){
+  if(id!==run)return;
+  phase.textContent=label+'暂时未能打开';meter.hidden=true;again.hidden=false;
+  if(e.message==='stale'){
+   transferText.textContent='站点刚刚更新，请刷新获取最新目录。';
+   again.onclick=()=>location.replace(location.pathname+'?update='+Date.now()+location.hash)
+  }else transferText.textContent=navigator.onLine===false?'网络已断开。请联网后重试或使用已保存的离线副本。':'网络响应较慢或文件不完整，请重试。请保留浏览器数据，以免丢失笔记。'
+ }finally{clearTimeout(slow)}
+}
+$('form').onsubmit=e=>{e.preventDefault();const v=$('entry').value;open(token(v)||(!v.trim()?saved():''))};
+if(entry)open(entry);else access()
+})();
+</script></body></html>
