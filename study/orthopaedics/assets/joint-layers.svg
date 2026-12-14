@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="322" viewBox="0 0 580 322">
+<title>典型滑膜关节的剖面</title>
+<defs>
+<pattern id="web" width="31" height="24" patternUnits="userSpaceOnUse" patternTransform="rotate(-14)">
+<rect width="31" height="24" fill="#fff2d4"/>
+<path d="M0 15 Q11 3 22 5 L31 15 M10 24 Q11 13 22 5 L19 0 M0 15 L10 24" fill="none" stroke="#d2b781" stroke-width="1.9" stroke-linejoin="round"/>
+</pattern>
+<linearGradient id="shell" x1="0" x2="0" y2="1"><stop stop-color="#edc57f"/><stop offset="0.5" stop-color="#fae9c7"/><stop offset="1" stop-color="#edc57f"/></linearGradient>
+<linearGradient id="marrow"><stop stop-color="#f2d8a8"/><stop offset=".7" stop-color="#fff2d5"/></linearGradient>
+</defs>
+<rect width="580" height="322" fill="#fffefa"/>
+
+<path d="M193 52 Q179 83 158 121 Q139 163 161 202 L201 273 L371 273 L415 202 Q437 163 418 120 Q389 67 387 52Z" fill="#dfeded" stroke="#a5794f" stroke-width="12" stroke-linejoin="round"/>
+<path d="M195 56 Q182 90 164 122 Q148 148 167 164 Q152 182 169 202 L205 265 M384 55 Q403 93 414 125 Q427 149 407 167 Q422 180 408 202 L369 265" stroke="#ba6351" stroke-width="5" fill="none" stroke-linecap="round"/>
+<path d="M210 12 C210 55 172 81 179 112 Q286 185 395 112 C402 80 366 52 366 12" fill="url(#shell)" stroke="#966f45" stroke-width="2"/>
+<path d="M223 12 C223 58 185 81 191 108 Q286 168 383 108 C388 81 353 54 353 12" fill="url(#web)"/>
+<path d="M179 112 Q286 185 395 112 L394 132 Q286 201 180 132 Z" fill="#8eccbf" stroke="#2d7873" stroke-width="2"/>
+<path d="M212 310 C212 266 176 228 179 170 Q286 242 395 170 C398 228 364 266 364 310" fill="url(#shell)" stroke="#966f45" stroke-width="2"/>
+<path d="M224 310 C224 266 190 229 191 190 Q286 249 383 190 C384 229 352 266 352 310" fill="url(#web)"/>
+<path d="M179 170 Q286 242 395 170 L396 151 Q286 219 178 151 Z" fill="#8eccbf" stroke="#2d7873" stroke-width="2"/>
+
+
+<polyline points="158,119 111,62 111,62" stroke="#355e5d" stroke-width="1.6" fill="none" stroke-linecap="round"/><circle cx="158" cy="119" r="3.4" fill="#245552"/><g font-family="PingFang SC,Microsoft Yahei,sans-serif" font-size="19" font-weight="550" text-anchor="middle" fill="#153e39"><text x="74" y="69">纤维层</text></g><polyline points="162,157 116,153 106,153" stroke="#355e5d" stroke-width="1.6" fill="none" stroke-linecap="round"/><circle cx="162" cy="157" r="3.4" fill="#245552"/><g font-family="PingFang SC,Microsoft Yahei,sans-serif" font-size="19" font-weight="550" text-anchor="middle" fill="#153e39"><text x="75" y="160">滑膜</text></g><polyline points="216,181 139,247 116,247" stroke="#355e5d" stroke-width="1.6" fill="none" stroke-linecap="round"/><circle cx="216" cy="181" r="3.4" fill="#245552"/><g font-family="PingFang SC,Microsoft Yahei,sans-serif" font-size="19" font-weight="550" text-anchor="middle" fill="#153e39"><text x="66" y="254">关节软骨</text></g><polyline points="323,90 434,62 464,62" stroke="#355e5d" stroke-width="1.6" fill="none" stroke-linecap="round"/><circle cx="323" cy="90" r="3.4" fill="#245552"/><g font-family="PingFang SC,Microsoft Yahei,sans-serif" font-size="19" font-weight="550" text-anchor="middle" fill="#153e39"><text x="501" y="69">松质骨</text></g><polyline points="315,172 415,153 464,153" stroke="#355e5d" stroke-width="1.6" fill="none" stroke-linecap="round"/><circle cx="315" cy="172" r="3.4" fill="#245552"/><g font-family="PingFang SC,Microsoft Yahei,sans-serif" font-size="19" font-weight="550" text-anchor="middle" fill="#153e39"><text x="502" y="160">关节腔</text></g><polyline points="332,205 427,247 460,247" stroke="#355e5d" stroke-width="1.6" fill="none" stroke-linecap="round"/><circle cx="332" cy="205" r="3.4" fill="#245552"/><g font-family="PingFang SC,Microsoft Yahei,sans-serif" font-size="19" font-weight="550" text-anchor="middle" fill="#153e39"><text x="509" y="254">软骨下骨</text></g>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="322" viewBox="0 0 580 322">
+<title>生长期长骨一端的纵向剖面</title>
+<defs>
+<pattern id="web" width="31" height="24" patternUnits="userSpaceOnUse" patternTransform="rotate(-14)">
+<rect width="31" height="24" fill="#fff2d4"/>
+<path d="M0 15 Q11 3 22 5 L31 15 M10 24 Q11 13 22 5 L19 0 M0 15 L10 24" fill="none" stroke="#d2b781" stroke-width="1.9" stroke-linejoin="round"/>
+</pattern>
+<linearGradient id="shell" x1="0" x2="0" y2="1"><stop stop-color="#edc57f"/><stop offset="0.5" stop-color="#fae9c7"/><stop offset="1" stop-color="#edc57f"/></linearGradient>
+<linearGradient id="marrow"><stop stop-color="#f2d8a8"/><stop offset=".7" stop-color="#fff2d5"/></linearGradient>
+</defs>
+<rect width="580" height="322" fill="#fffefa"/>
+
+<path d="M534 118L333 118 C280 118 248 84 210 82 L179 80 C113 65 63 100 63 158 C63 217 113 252 179 237 L210 235 C248 233 280 199 333 199 L534 199" stroke="#936d42" stroke-width="2.2" fill="url(#shell)"/>
+<path d="M173 88 C113 76 73 111 73 158 S114 240 173 229 L191 228 Q178 207 191 185 Q201 166 190 145 Q181 125 192 89Z" fill="url(#web)"/>
+<path d="M207 89 Q195 125 204 145 Q215 166 205 185 Q193 207 207 228 C252 227 286 182 353 182 L354 136 C286 136 252 91 207 89" fill="url(#web)"/>
+<path d="M323 134 C354 141 373 136 386 136 H534 V181 H365 Q338 181 323 184 Q337 158 323 134" fill="url(#marrow)"/>
+<path d="M191 82 Q180 118 190 145 Q201 166 191 185 Q178 207 192 236 L207 235 Q194 208 205 185 Q215 166 205 145 Q195 125 207 82Z" fill="#a7d8ce" stroke="#307c75" stroke-width="1.6"/>
+<path d="M143 78 C33 73 34 242 143 239 C23 276 23 42 143 78Z" fill="#7dbfba" stroke="#387a76" stroke-width="2"/>
+<path d="M225 80 Q290 111 334 112 H532 M225 237 Q290 206 334 205 H532" stroke="#a97657" stroke-width="4" fill="none" stroke-linecap="round"/>
+<path d="M482 248 L415 162 Q397 146 346 158 L274 173 M411 159 Q446 166 519 159" stroke="#af5144" stroke-width="4.8" fill="none" stroke-linecap="round"/>
+<path d="M312 165 L269 133 M292 170 L271 192 M364 155 L350 145" stroke="#bc5e50" stroke-width="2.8" fill="none" stroke-linecap="round"/>
+<path d="M534 113l-5 10 9 12-6 12 6 13-7 14 7 13-4 19" stroke="#946e44" stroke-width="2" fill="none"/>
+
+<polyline points="127,112 127,60 116,47" stroke="#355e5d" stroke-width="1.6" fill="none" stroke-linecap="round"/><circle cx="127" cy="112" r="3.4" fill="#245552"/><g font-family="PingFang SC,Microsoft Yahei,sans-serif" font-size="19" font-weight="550" text-anchor="middle" fill="#153e39"><text x="116" y="38">骨骺</text></g><polyline points="198,119 198,62 202,47" stroke="#355e5d" stroke-width="1.6" fill="none" stroke-linecap="round"/><circle cx="198" cy="119" r="3.4" fill="#245552"/><g font-family="PingFang SC,Microsoft Yahei,sans-serif" font-size="19" font-weight="550" text-anchor="middle" fill="#153e39"><text x="202" y="38">生长板</text></g><polyline points="254,123 254,78 284,47" stroke="#355e5d" stroke-width="1.6" fill="none" stroke-linecap="round"/><circle cx="254" cy="123" r="3.4" fill="#245552"/><g font-family="PingFang SC,Microsoft Yahei,sans-serif" font-size="19" font-weight="550" text-anchor="middle" fill="#153e39"><text x="284" y="38">干骺端</text></g><polyline points="424,125 424,74 430,47" stroke="#355e5d" stroke-width="1.6" fill="none" stroke-linecap="round"/><circle cx="424" cy="125" r="3.4" fill="#245552"/><g font-family="PingFang SC,Microsoft Yahei,sans-serif" font-size="19" font-weight="550" text-anchor="middle" fill="#153e39"><text x="430" y="38">骨干</text></g><polyline points="55,158 27,176 27,245 55,275" stroke="#355e5d" stroke-width="1.6" fill="none" stroke-linecap="round"/><circle cx="55" cy="158" r="3.4" fill="#245552"/><g font-family="PingFang SC,Microsoft Yahei,sans-serif" font-size="19" font-weight="550" text-anchor="middle" fill="#153e39"><text x="55" y="297">关节软骨</text></g><polyline points="139,198 139,247 160,275" stroke="#355e5d" stroke-width="1.6" fill="none" stroke-linecap="round"/><circle cx="139" cy="198" r="3.4" fill="#245552"/><g font-family="PingFang SC,Microsoft Yahei,sans-serif" font-size="19" font-weight="550" text-anchor="middle" fill="#153e39"><text x="160" y="297">松质骨</text></g><polyline points="313,194 313,238 262,275" stroke="#355e5d" stroke-width="1.6" fill="none" stroke-linecap="round"/><circle cx="313" cy="194" r="3.4" fill="#245552"/><g font-family="PingFang SC,Microsoft Yahei,sans-serif" font-size="19" font-weight="550" text-anchor="middle" fill="#153e39"><text x="262" y="297">骨皮质</text></g><polyline points="375,171 375,245 369,275" stroke="#355e5d" stroke-width="1.6" fill="none" stroke-linecap="round"/><circle cx="375" cy="171" r="3.4" fill="#245552"/><g font-family="PingFang SC,Microsoft Yahei,sans-serif" font-size="19" font-weight="550" text-anchor="middle" fill="#153e39"><text x="369" y="297">骨髓腔</text></g><polyline points="472,235 487,253 487,275" stroke="#355e5d" stroke-width="1.6" fill="none" stroke-linecap="round"/><circle cx="472" cy="235" r="3.4" fill="#245552"/><g font-family="PingFang SC,Microsoft Yahei,sans-serif" font-size="19" font-weight="550" text-anchor="middle" fill="#153e39"><text x="487" y="297">滋养动脉</text></g>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 356" width="620" height="356" role="img"><title>颅内血肿形态比较</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0 10 5 0 10" fill="#246354"/></marker></defs>
+<rect width="620" height="356" rx="12" fill="#f8f8f0"/>
+<g stroke-linejoin="round" stroke-linecap="round" stroke="#29584f" stroke-width="3" fill="none"><g transform="translate(164,142)"><ellipse rx="106" ry="122" fill="#efe4cd"/><ellipse rx="95" ry="111" fill="#d7e6dc"/>
+ <path d="M0-110V-38M0 108V42" stroke-dasharray="5 6"/><path d="M-10 -19Q-38-34-22-5L-10 17M10 -19Q38-34 22-5L10 17" stroke="#638d81" stroke-width="8"/>
+ <path stroke="#7c9c8b" stroke-width="2" d="M-59-83q25 6 23 32M32-99q-20 30 10 40M90 28q-38-6-39 12M-61 82q23-6 19-38M-73 65q22-5 21-27M43 100q9-29-9-42M54-14q-2-21 33-29M-30 -104q2 29-18 39M76 66l-24-3"/></g><g transform="translate(456,142)"><ellipse rx="106" ry="122" fill="#efe4cd"/><ellipse rx="95" ry="111" fill="#d7e6dc"/>
+ <path d="M0-110V-38M0 108V42" stroke-dasharray="5 6"/><path d="M-10 -19Q-38-34-22-5L-10 17M10 -19Q38-34 22-5L10 17" stroke="#638d81" stroke-width="8"/>
+ <path stroke="#7c9c8b" stroke-width="2" d="M-59-83q25 6 23 32M32-99q-20 30 10 40M90 28q-38-6-39 12M-61 82q23-6 19-38M-73 65q22-5 21-27M43 100q9-29-9-42M54-14q-2-21 33-29M-30 -104q2 29-18 39M76 66l-24-3"/></g><g fill="#c56d54" stroke="#8e4235"><path d="M87 77C62 111 65 178 89 210Q157 145 87 77Z"/><path d="M430 35C340 66 333 223 432 249Q343 142 430 35Z"/></g></g>
+<g text-anchor="middle" font-family="PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif" fill="#183f36"><text x="164" y="302" font-size="22" font-weight="500">硬膜外 · 双凸形</text><text x="456" y="302" font-size="22" font-weight="500">硬膜下 · 新月形</text><text x="164" y="330" font-size="16" font-weight="500">常受颅缝限制</text><text x="456" y="330" font-size="16" font-weight="500">可越过颅缝</text></g></svg>

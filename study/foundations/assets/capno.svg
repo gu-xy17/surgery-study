@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 510 270">
+<defs><pattern id="g" width="18" height="18" patternUnits="userSpaceOnUse"><path d="M18 0H0V18" stroke="#dce5d9" fill="none"/></pattern></defs>
+<rect width="510" height="270" fill="#f6f8ef"/><rect width="510" height="270" fill="url(#g)"/>
+<g fill="#234d44" font-size="16" font-weight="600" font-family="system-ui,sans-serif"><text x="28" y="32">正常波形</text><text x="28" y="159">呼气受阻</text>
+<path d="M27 116H486 M27 239H486" stroke="#a3b8ae" fill="none"/>
+<g stroke="#106458" stroke-width="4" stroke-linejoin="round" fill="none"><path id="std" d="M28 116H54 C68 116 63 58 78 56L210 47 Q216 47 220 81T232 116 H256"/><use href="#std" x="228"/>
+<path id="obs" stroke="#b56825" d="M28 239H45 Q58 239 76 220Q98 195 128 190L216 166Q220 166 224 201T238 239H256"/><use href="#obs" x="228"/></g>
+<g stroke="#96591e" stroke-width="1.5" fill="none"><path d="M210 47V25H237 M128 190V152H157"/></g><g fill="#995215"><circle cx="210" cy="47" r="4.5"/><circle cx="128" cy="190" r="4.5"/><text x="244" y="31">呼气末</text><text x="164" y="158">上升支变缓</text></g></g></svg>
